@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-11-28T01:29:26Z",
+ "generated": "2026-11-28T23:45:01Z",
  "seats": {
   "source": "UK Parliament Members API",
   "licence": "Contains Parliamentary information licensed under the Open Parliament Licence v3.0",
@@ -1971,15 +1971,14 @@
   "from": "2026-11-13",
   "to": "2026-11-26",
   "average": {
-   "labour": 28.2,
+   "labour": 28.3,
    "conservative": 21.8,
    "reform": 21.4,
-   "libDem": 8.9,
+   "libDem": 9.0,
    "green": 8.8,
-   "snp": 2.7,
+   "snp": 2.5,
    "plaid": 1.0,
    "restoreBritain": 3.7,
-   "yourParty": 0.0,
    "others": 3.5
   },
   "polls": [
@@ -2014,7 +2013,7 @@
      "reform": 20.0,
      "libDem": 8.0,
      "green": 9.0,
-     "snp": 3.0,
+     "snp": 2.0,
      "plaid": 1.0,
      "restoreBritain": 4.0,
      "others": 2.0
@@ -2036,8 +2035,7 @@
      "snp": 2.0,
      "plaid": 1.0,
      "restoreBritain": 4.0,
-     "others": 2.0,
-     "yourParty": 0.0
+     "others": 2.0
     }
    },
    {
