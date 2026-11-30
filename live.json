@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-11-28T23:45:01Z",
+ "generated": "2026-11-30T19:27:51Z",
  "seats": {
   "source": "UK Parliament Members API",
   "licence": "Contains Parliamentary information licensed under the Open Parliament Licence v3.0",
@@ -1967,21 +1967,58 @@
  "polls": {
   "source": "Opinion polling for the next United Kingdom general election, Wikipedia (CC BY-SA 4.0), from the pollsters' published figures",
   "sourceURL": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election",
-  "method": "The latest Great Britain poll from each pollster with fieldwork ending in the 14 days to 26 November 2026, averaged with equal weight.",
-  "from": "2026-11-13",
-  "to": "2026-11-26",
+  "method": "The latest Great Britain poll from each pollster with fieldwork ending in the 14 days to 30 November 2026, averaged with equal weight.",
+  "from": "2026-11-17",
+  "to": "2026-11-30",
   "average": {
    "labour": 28.3,
-   "conservative": 21.8,
-   "reform": 21.4,
-   "libDem": 9.0,
-   "green": 8.8,
+   "conservative": 21.7,
+   "reform": 21.1,
+   "libDem": 9.2,
+   "green": 9.0,
    "snp": 2.5,
    "plaid": 1.0,
    "restoreBritain": 3.7,
    "others": 3.5
   },
   "polls": [
+   {
+    "pollster": "Deltapoll",
+    "client": "N/A",
+    "start": "2026-11-27",
+    "end": "2026-11-30",
+    "area": "GB",
+    "sample": 2076,
+    "shares": {
+     "labour": 33.0,
+     "conservative": 22.0,
+     "reform": 22.0,
+     "libDem": 8.0,
+     "green": 8.0,
+     "snp": 3.0,
+     "plaid": 1.0,
+     "others": 3.0
+    }
+   },
+   {
+    "pollster": "Survation",
+    "client": "N/A",
+    "start": "2026-11-26",
+    "end": "2026-11-27",
+    "area": "UK",
+    "sample": 2009,
+    "shares": {
+     "labour": 28.0,
+     "conservative": 22.0,
+     "reform": 23.0,
+     "libDem": 10.0,
+     "green": 8.0,
+     "snp": 3.0,
+     "plaid": 1.0,
+     "restoreBritain": 2.0,
+     "others": 4.0
+    }
+   },
    {
     "pollster": "Find Out Now",
     "client": "N/A",
@@ -2055,43 +2092,6 @@
      "plaid": 1.0,
      "restoreBritain": 5.0,
      "others": 2.0
-    }
-   },
-   {
-    "pollster": "Deltapoll",
-    "client": "N/A",
-    "start": "2026-11-20",
-    "end": "2026-11-23",
-    "area": "GB",
-    "sample": 1933,
-    "shares": {
-     "labour": 32.0,
-     "conservative": 22.0,
-     "reform": 24.0,
-     "libDem": 7.0,
-     "green": 8.0,
-     "snp": 3.0,
-     "plaid": 1.0,
-     "others": 3.0
-    }
-   },
-   {
-    "pollster": "Survation",
-    "client": "N/A",
-    "start": "2026-11-18",
-    "end": "2026-11-21",
-    "area": "UK",
-    "sample": 1663,
-    "shares": {
-     "labour": 29.0,
-     "conservative": 23.0,
-     "reform": 23.0,
-     "libDem": 9.0,
-     "green": 7.0,
-     "snp": 3.0,
-     "plaid": 1.0,
-     "restoreBritain": 2.0,
-     "others": 4.0
     }
    },
    {
