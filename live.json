@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-03T07:45:19Z",
+ "generated": "2026-12-04T09:44:39Z",
  "seats": {
   "source": "UK Parliament Members API",
   "licence": "Contains Parliamentary information licensed under the Open Parliament Licence v3.0",
@@ -1967,21 +1967,58 @@
  "polls": {
   "source": "Opinion polling for the next United Kingdom general election, Wikipedia (CC BY-SA 4.0), from the pollsters' published figures",
   "sourceURL": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election",
-  "method": "The latest Great Britain poll from each pollster with fieldwork ending in the 14 days to 1 December 2026, averaged with equal weight.",
-  "from": "2026-11-18",
-  "to": "2026-12-01",
+  "method": "The latest Great Britain poll from each pollster with fieldwork ending in the 14 days to 3 December 2026, averaged with equal weight.",
+  "from": "2026-11-20",
+  "to": "2026-12-03",
   "average": {
-   "labour": 28.7,
+   "labour": 28.3,
    "conservative": 21.6,
    "reform": 21.0,
-   "libDem": 9.1,
+   "libDem": 9.3,
    "green": 9.1,
-   "snp": 2.7,
+   "snp": 2.6,
    "plaid": 1.0,
-   "restoreBritain": 3.4,
-   "others": 3.4
+   "restoreBritain": 4.3,
+   "others": 2.8
   },
   "polls": [
+   {
+    "pollster": "Find Out Now",
+    "client": "N/A",
+    "start": "2026-12-02",
+    "end": "2026-12-03",
+    "area": "GB",
+    "sample": 2550,
+    "shares": {
+     "labour": 24.0,
+     "conservative": 23.0,
+     "reform": 22.0,
+     "libDem": 10.0,
+     "green": 11.0,
+     "snp": 3.0,
+     "plaid": 1.0,
+     "others": 5.0
+    }
+   },
+   {
+    "pollster": "Prolific",
+    "client": "N/A",
+    "start": "2026-12-01",
+    "end": "2026-12-02",
+    "area": "GB",
+    "sample": 1508,
+    "shares": {
+     "labour": 28.0,
+     "conservative": 20.0,
+     "reform": 20.0,
+     "libDem": 10.0,
+     "green": 10.0,
+     "snp": 2.0,
+     "plaid": 1.0,
+     "restoreBritain": 8.0,
+     "others": 1.0
+    }
+   },
    {
     "pollster": "More in Common",
     "client": "N/A",
@@ -2055,24 +2092,6 @@
      "plaid": 1.0,
      "restoreBritain": 2.0,
      "others": 4.0
-    }
-   },
-   {
-    "pollster": "Find Out Now",
-    "client": "N/A",
-    "start": "2026-11-25",
-    "end": "2026-11-26",
-    "area": "GB",
-    "sample": 2874,
-    "shares": {
-     "labour": 26.0,
-     "conservative": 21.0,
-     "reform": 21.0,
-     "libDem": 9.0,
-     "green": 12.0,
-     "snp": 3.0,
-     "plaid": 1.0,
-     "others": 7.0
     }
    },
    {
