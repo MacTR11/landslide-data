@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-13T21:54:10Z",
+ "generated": "2026-12-15T02:06:23Z",
  "seats": {
   "source": "UK Parliament Members API",
   "licence": "Contains Parliamentary information licensed under the Open Parliament Licence v3.0",
@@ -465,7 +465,7 @@
     "party": "labour"
    },
    "Coventry South": {
-    "party": "yourParty"
+    "party": "independent"
    },
    "Cowdenbeath and Kirkcaldy": {
     "party": "labour"
