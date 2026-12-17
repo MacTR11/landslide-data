@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-16T17:23:20Z",
+ "generated": "2026-12-17T00:18:30Z",
  "seats": {
   "source": "UK Parliament Members API",
   "licence": "Contains Parliamentary information licensed under the Open Parliament Licence v3.0",
@@ -1967,41 +1967,22 @@
  "polls": {
   "source": "Opinion polling for the next United Kingdom general election, Wikipedia (CC BY-SA 4.0), from the pollsters' published figures",
   "sourceURL": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election",
-  "method": "The latest Great Britain poll from each pollster with fieldwork ending in the 14 days to 15 December 2026, averaged with equal weight.",
-  "from": "2026-12-02",
-  "to": "2026-12-15",
+  "method": "The latest Great Britain poll from each pollster with fieldwork ending in the 14 days to 14 December 2026, averaged with equal weight.",
+  "from": "2026-12-01",
+  "to": "2026-12-14",
   "average": {
    "labour": 28.1,
-   "conservative": 21.2,
+   "conservative": 21.1,
    "reform": 20.1,
-   "libDem": 8.9,
-   "green": 9.8,
-   "snp": 2.5,
+   "libDem": 9.0,
+   "green": 9.9,
+   "snp": 2.4,
    "plaid": 1.2,
    "restoreBritain": 4.9,
    "yourParty": 0.0,
    "others": 3.3
   },
   "polls": [
-   {
-    "pollster": "More in Common",
-    "client": "N/A",
-    "start": "2026-12-11",
-    "end": "2026-12-15",
-    "area": "GB",
-    "sample": 2303,
-    "shares": {
-     "labour": 26.0,
-     "conservative": 26.0,
-     "reform": 19.0,
-     "libDem": 9.0,
-     "green": 8.0,
-     "snp": 3.0,
-     "plaid": 1.0,
-     "restoreBritain": 6.0,
-     "others": 1.0
-    }
-   },
    {
     "pollster": "YouGov",
     "client": "The Times/Sky News",
@@ -2113,6 +2094,25 @@
      "restoreBritain": 6.0,
      "others": 3.0,
      "yourParty": 0.0
+    }
+   },
+   {
+    "pollster": "More in Common",
+    "client": "N/A",
+    "start": "2026-12-04",
+    "end": "2026-12-08",
+    "area": "GB",
+    "sample": 2052,
+    "shares": {
+     "labour": 27.0,
+     "conservative": 25.0,
+     "reform": 19.0,
+     "libDem": 10.0,
+     "green": 9.0,
+     "snp": 2.0,
+     "plaid": 1.0,
+     "restoreBritain": 6.0,
+     "others": 1.0
     }
    },
    {
