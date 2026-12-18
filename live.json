@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-17T13:24:12Z",
+ "generated": "2026-12-18T12:58:17Z",
  "seats": {
   "source": "UK Parliament Members API",
   "licence": "Contains Parliamentary information licensed under the Open Parliament Licence v3.0",
@@ -2174,19 +2174,36 @@
    "scotland": {
     "source": "Opinion polling in Scotland for the next United Kingdom general election, Wikipedia (CC BY-SA 4.0), from the pollsters' published figures",
     "sourceURL": "https://en.wikipedia.org/wiki/Opinion_polling_in_Scotland_for_the_next_United_Kingdom_general_election",
-    "method": "The latest Scottish poll from each pollster with fieldwork ending in the 60 days to 18 November 2026, averaged with equal weight.",
-    "from": "2026-09-20",
-    "to": "2026-11-18",
+    "method": "The latest Scottish poll from each pollster with fieldwork ending in the 60 days to 11 December 2026, averaged with equal weight.",
+    "from": "2026-10-13",
+    "to": "2026-12-11",
     "average": {
-     "labour": 21.2,
-     "conservative": 12.4,
-     "reform": 16.2,
-     "libDem": 7.5,
-     "green": 7.0,
-     "snp": 31.4,
-     "others": 4.3
+     "labour": 22.1,
+     "conservative": 13.5,
+     "reform": 15.5,
+     "libDem": 6.8,
+     "green": 5.5,
+     "snp": 31.8,
+     "others": 4.8
     },
     "polls": [
+     {
+      "pollster": "Survation",
+      "client": "The SNP",
+      "start": "2026-12-04",
+      "end": "2026-12-11",
+      "area": "",
+      "sample": 1002,
+      "shares": {
+       "labour": 19.0,
+       "conservative": 12.0,
+       "reform": 18.0,
+       "libDem": 8.0,
+       "green": 6.0,
+       "snp": 32.0,
+       "others": 4.0
+      }
+     },
      {
       "pollster": "Ipsos",
       "client": "STV",
@@ -2222,23 +2239,6 @@
       }
      },
      {
-      "pollster": "Survation",
-      "client": "Fore Energy Ltd.",
-      "start": "2026-10-09",
-      "end": "2026-10-14",
-      "area": "",
-      "sample": 1003,
-      "shares": {
-       "labour": 20.0,
-       "conservative": 12.0,
-       "reform": 20.0,
-       "libDem": 9.0,
-       "green": 7.0,
-       "snp": 30.0,
-       "others": 2.0
-      }
-     },
-     {
       "pollster": "More in Common",
       "client": "",
       "start": "2026-10-09",
@@ -2253,40 +2253,6 @@
        "green": 3.0,
        "snp": 30.0,
        "others": 6.0
-      }
-     },
-     {
-      "pollster": "Public First",
-      "client": "Adura",
-      "start": "2026-10-08",
-      "end": "2026-10-10",
-      "area": "",
-      "sample": 406,
-      "shares": {
-       "labour": 23.0,
-       "conservative": 9.0,
-       "reform": 20.0,
-       "libDem": 6.0,
-       "green": 8.0,
-       "snp": 32.0,
-       "others": 2.0
-      }
-     },
-     {
-      "pollster": "Find Out Now",
-      "client": "PLMR",
-      "start": "2026-09-25",
-      "end": "2026-10-02",
-      "area": "",
-      "sample": 557,
-      "shares": {
-       "labour": 15.0,
-       "conservative": 11.0,
-       "reform": 13.0,
-       "libDem": 11.0,
-       "green": 11.0,
-       "snp": 31.0,
-       "others": 7.0
       }
      }
     ]
