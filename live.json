@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-22T23:16:02Z",
+ "generated": "2026-12-23T23:11:42Z",
  "seats": {
   "source": "UK Parliament Members API",
   "licence": "Contains Parliamentary information licensed under the Open Parliament Licence v3.0",
@@ -1971,16 +1971,16 @@
   "from": "2026-12-09",
   "to": "2026-12-22",
   "average": {
-   "labour": 28.1,
-   "conservative": 21.4,
-   "reform": 20.5,
-   "libDem": 9.4,
+   "labour": 28.5,
+   "conservative": 21.1,
+   "reform": 20.6,
+   "libDem": 9.5,
    "green": 9.3,
    "snp": 2.5,
    "plaid": 1.1,
-   "restoreBritain": 4.5,
+   "restoreBritain": 4.3,
    "yourParty": 0.0,
-   "others": 3.2
+   "others": 3.1
   },
   "polls": [
    {
@@ -2022,6 +2022,25 @@
     }
    },
    {
+    "pollster": "More in Common",
+    "client": "N/A",
+    "start": "2026-12-18",
+    "end": "2026-12-21",
+    "area": "GB",
+    "sample": 2150,
+    "shares": {
+     "labour": 29.0,
+     "conservative": 24.0,
+     "reform": 20.0,
+     "libDem": 10.0,
+     "green": 8.0,
+     "snp": 3.0,
+     "plaid": 1.0,
+     "restoreBritain": 5.0,
+     "others": 1.0
+    }
+   },
+   {
     "pollster": "Find Out Now",
     "client": "N/A",
     "start": "2026-12-16",
@@ -2037,25 +2056,6 @@
      "snp": 2.0,
      "plaid": 1.0,
      "others": 7.0
-    }
-   },
-   {
-    "pollster": "More in Common",
-    "client": "N/A",
-    "start": "2026-12-11",
-    "end": "2026-12-15",
-    "area": "GB",
-    "sample": 2303,
-    "shares": {
-     "labour": 26.0,
-     "conservative": 26.0,
-     "reform": 19.0,
-     "libDem": 9.0,
-     "green": 8.0,
-     "snp": 3.0,
-     "plaid": 1.0,
-     "restoreBritain": 6.0,
-     "others": 1.0
     }
    },
    {
