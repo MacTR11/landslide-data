@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-23T23:11:42Z",
+ "generated": "2026-12-24T23:02:56Z",
  "seats": {
   "source": "UK Parliament Members API",
   "licence": "Contains Parliamentary information licensed under the Open Parliament Licence v3.0",
@@ -1967,22 +1967,40 @@
  "polls": {
   "source": "Opinion polling for the next United Kingdom general election, Wikipedia (CC BY-SA 4.0), from the pollsters' published figures",
   "sourceURL": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election",
-  "method": "The latest Great Britain poll from each pollster with fieldwork ending in the 14 days to 22 December 2026, averaged with equal weight.",
-  "from": "2026-12-09",
-  "to": "2026-12-22",
+  "method": "The latest Great Britain poll from each pollster with fieldwork ending in the 14 days to 23 December 2026, averaged with equal weight.",
+  "from": "2026-12-10",
+  "to": "2026-12-23",
   "average": {
    "labour": 28.5,
-   "conservative": 21.1,
-   "reform": 20.6,
+   "conservative": 20.8,
+   "reform": 21.0,
    "libDem": 9.5,
    "green": 9.3,
-   "snp": 2.5,
+   "snp": 2.7,
    "plaid": 1.1,
    "restoreBritain": 4.3,
    "yourParty": 0.0,
-   "others": 3.1
+   "others": 2.8
   },
   "polls": [
+   {
+    "pollster": "Find Out Now",
+    "client": "N/A",
+    "start": "2026-12-23",
+    "end": "2026-12-23",
+    "area": "GB",
+    "sample": 3017,
+    "shares": {
+     "labour": 27.0,
+     "conservative": 21.0,
+     "reform": 22.0,
+     "libDem": 10.0,
+     "green": 11.0,
+     "snp": 3.0,
+     "plaid": 1.0,
+     "others": 6.0
+    }
+   },
    {
     "pollster": "Survation",
     "client": "N/A",
@@ -2038,24 +2056,6 @@
      "plaid": 1.0,
      "restoreBritain": 5.0,
      "others": 1.0
-    }
-   },
-   {
-    "pollster": "Find Out Now",
-    "client": "N/A",
-    "start": "2026-12-16",
-    "end": "2026-12-17",
-    "area": "GB",
-    "sample": 2813,
-    "shares": {
-     "labour": 27.0,
-     "conservative": 23.0,
-     "reform": 19.0,
-     "libDem": 10.0,
-     "green": 11.0,
-     "snp": 2.0,
-     "plaid": 1.0,
-     "others": 7.0
     }
    },
    {
