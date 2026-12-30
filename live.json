@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-27T22:26:09Z",
+ "generated": "2026-12-30T14:32:28Z",
  "seats": {
   "source": "UK Parliament Members API",
   "licence": "Contains Parliamentary information licensed under the Open Parliament Licence v3.0",
@@ -2139,19 +2139,36 @@
    "scotland": {
     "source": "Opinion polling in Scotland for the next United Kingdom general election, Wikipedia (CC BY-SA 4.0), from the pollsters' published figures",
     "sourceURL": "https://en.wikipedia.org/wiki/Opinion_polling_in_Scotland_for_the_next_United_Kingdom_general_election",
-    "method": "The latest Scottish poll from each pollster with fieldwork ending in the 60 days to 11 December 2026, averaged with equal weight.",
-    "from": "2026-10-13",
-    "to": "2026-12-11",
+    "method": "The latest Scottish poll from each pollster with fieldwork ending in the 60 days to 17 December 2026, averaged with equal weight.",
+    "from": "2026-10-19",
+    "to": "2026-12-17",
     "average": {
-     "labour": 22.1,
-     "conservative": 13.5,
-     "reform": 15.5,
-     "libDem": 6.8,
-     "green": 5.5,
+     "labour": 21.1,
+     "conservative": 13.3,
+     "reform": 16.3,
+     "libDem": 6.5,
+     "green": 6.5,
      "snp": 31.8,
-     "others": 4.8
+     "others": 4.5
     },
     "polls": [
+     {
+      "pollster": "Find Out Now",
+      "client": "The National",
+      "start": "2026-12-11",
+      "end": "2026-12-17",
+      "area": "",
+      "sample": 1002,
+      "shares": {
+       "labour": 20.0,
+       "conservative": 12.0,
+       "reform": 19.0,
+       "libDem": 7.0,
+       "green": 7.0,
+       "snp": 30.0,
+       "others": 5.0
+      }
+     },
      {
       "pollster": "Survation",
       "client": "The SNP",
@@ -2201,23 +2218,6 @@
        "green": 7.0,
        "snp": 32.0,
        "others": 5.0
-      }
-     },
-     {
-      "pollster": "More in Common",
-      "client": "",
-      "start": "2026-10-09",
-      "end": "2026-10-13",
-      "area": "",
-      "sample": 1035,
-      "shares": {
-       "labour": 24.0,
-       "conservative": 13.0,
-       "reform": 16.0,
-       "libDem": 8.0,
-       "green": 3.0,
-       "snp": 30.0,
-       "others": 6.0
       }
      }
     ]
