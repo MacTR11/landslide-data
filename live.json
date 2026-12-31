@@ -1,6 +1,6 @@
 {
  "format": 1,
- "generated": "2026-12-30T14:32:28Z",
+ "generated": "2026-12-31T14:43:00Z",
  "seats": {
   "source": "UK Parliament Members API",
   "licence": "Contains Parliamentary information licensed under the Open Parliament Licence v3.0",
@@ -1967,38 +1967,37 @@
  "polls": {
   "source": "Opinion polling for the next United Kingdom general election, Wikipedia (CC BY-SA 4.0), from the pollsters' published figures",
   "sourceURL": "https://en.wikipedia.org/wiki/Opinion_polling_for_the_next_United_Kingdom_general_election",
-  "method": "The latest Great Britain poll from each pollster with fieldwork ending in the 14 days to 23 December 2026, averaged with equal weight.",
-  "from": "2026-12-10",
-  "to": "2026-12-23",
+  "method": "The latest Great Britain poll from each pollster with fieldwork ending in the 14 days to 30 December 2026, averaged with equal weight.",
+  "from": "2026-12-17",
+  "to": "2026-12-30",
   "average": {
-   "labour": 28.5,
-   "conservative": 21.0,
-   "reform": 20.9,
-   "libDem": 9.6,
+   "labour": 27.5,
+   "conservative": 21.6,
+   "reform": 20.4,
+   "libDem": 10.6,
    "green": 9.1,
    "snp": 2.7,
-   "plaid": 1.1,
-   "restoreBritain": 4.4,
-   "yourParty": 0.0,
-   "others": 2.7
+   "plaid": 1.0,
+   "restoreBritain": 3.9,
+   "others": 3.2
   },
   "polls": [
    {
     "pollster": "Find Out Now",
     "client": "N/A",
-    "start": "2026-12-23",
-    "end": "2026-12-23",
+    "start": "2026-12-30",
+    "end": "2026-12-30",
     "area": "GB",
-    "sample": 3017,
+    "sample": 2585,
     "shares": {
      "labour": 27.0,
      "conservative": 21.0,
-     "reform": 22.0,
-     "libDem": 10.0,
+     "reform": 19.0,
+     "libDem": 11.0,
      "green": 11.0,
      "snp": 3.0,
      "plaid": 1.0,
-     "others": 6.0
+     "others": 7.0
     }
    },
    {
@@ -2056,82 +2055,6 @@
      "plaid": 1.0,
      "restoreBritain": 5.0,
      "others": 1.0
-    }
-   },
-   {
-    "pollster": "More in Common (MRP)",
-    "client": "N/A",
-    "start": "2026-11-05",
-    "end": "2026-12-15",
-    "area": "GB",
-    "sample": 12581,
-    "shares": {
-     "labour": 29.0,
-     "conservative": 23.0,
-     "reform": 20.0,
-     "libDem": 10.0,
-     "green": 8.0,
-     "snp": 3.0,
-     "plaid": 1.0,
-     "restoreBritain": 5.0,
-     "others": 1.0
-    }
-   },
-   {
-    "pollster": "Opinium",
-    "client": "The Observer",
-    "start": "2026-12-09",
-    "end": "2026-12-11",
-    "area": "GB",
-    "sample": 1552,
-    "shares": {
-     "labour": 29.0,
-     "conservative": 20.0,
-     "reform": 22.0,
-     "libDem": 9.0,
-     "green": 10.0,
-     "snp": 3.0,
-     "plaid": 1.0,
-     "others": 5.0
-    }
-   },
-   {
-    "pollster": "Ipsos",
-    "client": "N/A",
-    "start": "2026-12-03",
-    "end": "2026-12-10",
-    "area": "GB",
-    "sample": 1460,
-    "shares": {
-     "labour": 31.0,
-     "conservative": 21.0,
-     "reform": 23.0,
-     "libDem": 8.0,
-     "green": 10.0,
-     "snp": 3.0,
-     "plaid": 1.0,
-     "restoreBritain": 4.0,
-     "others": 0.0
-    }
-   },
-   {
-    "pollster": "Trajectory Partnership",
-    "client": "N/A",
-    "start": "2026-12-01",
-    "end": "2026-12-10",
-    "area": "GB",
-    "sample": 1461,
-    "shares": {
-     "labour": 31.0,
-     "conservative": 19.0,
-     "reform": 19.0,
-     "libDem": 9.0,
-     "green": 9.0,
-     "snp": 2.0,
-     "plaid": 2.0,
-     "restoreBritain": 6.0,
-     "others": 3.0,
-     "yourParty": 0.0
     }
    }
   ],
